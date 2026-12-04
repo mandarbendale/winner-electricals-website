@@ -12,9 +12,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-<!-- ICONS -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
 <style>
 :root {
   --bg:#071321;
@@ -43,7 +40,7 @@ header{
   position:sticky;
   top:0;
   z-index:1000;
-  background:rgba(7,19,33,.96);
+  background:rgba(7,19,33,.94);
   backdrop-filter:blur(15px);
   border-bottom:1px solid var(--border);
 }
@@ -73,7 +70,7 @@ header{
   color:#d9e5f3;
   transition:.3s;
 }
-.nav-links a:hover{color:var(--cyan)}
+.nav-links a:hover{color:var(--blue)}
 .nav-contact{
   background:var(--blue);
   padding:11px 19px;
@@ -89,18 +86,25 @@ header{
   cursor:pointer;
 }
 
-/* HERO */
+/* HERO - ELECTRIC BLUE BACKGROUND */
+
 .hero{
-  min-height:700px;
+  min-height:690px;
   display:flex;
   align-items:center;
   position:relative;
   overflow:hidden;
   background:
-    linear-gradient(90deg,rgba(4,13,25,.96),rgba(4,16,30,.82) 48%,rgba(4,16,30,.38)),
-    url("https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=2000&q=90")
+    linear-gradient(
+      90deg,
+      rgba(4,14,27,.78),
+      rgba(4,18,34,.48) 55%,
+      rgba(4,18,34,.18)
+    ),
+    url("hero-electric-blue.png")
     center/cover no-repeat;
 }
+
 .hero:after{
   content:"";
   position:absolute;
@@ -108,15 +112,10 @@ header{
   right:-180px;top:100px;
   background:var(--blue);
   filter:blur(180px);
-  opacity:.17;
-  pointer-events:none;
+  opacity:.15;
 }
-.hero-content{
-  position:relative;
-  z-index:2;
-  padding:110px 0;
-  max-width:780px;
-}
+
+.hero-content{position:relative;z-index:2;padding:100px 0;max-width:780px}
 .eyebrow{
   color:var(--cyan);
   font-size:12px;
@@ -135,14 +134,9 @@ header{
 .hero p{
   max-width:650px;
   font-size:17px;
-  color:#d0deec;
+  color:#c0d0e1;
 }
-.buttons{
-  display:flex;
-  gap:15px;
-  flex-wrap:wrap;
-  margin-top:35px;
-}
+.buttons{display:flex;gap:15px;flex-wrap:wrap;margin-top:35px}
 .btn{
   display:inline-flex;
   align-items:center;
@@ -155,20 +149,13 @@ header{
   font-size:13px;
   transition:.3s;
 }
-.btn:hover{
-  background:#0879d0;
-  transform:translateY(-3px);
-  box-shadow:0 8px 25px rgba(36,156,255,.25);
-}
-.btn-outline{
-  background:rgba(5,20,36,.35);
-  border:1px solid var(--blue);
-}
+.btn:hover{background:#0879d0;transform:translateY(-3px)}
+.btn-outline{background:transparent;border:1px solid var(--blue)}
 .hero-location{
   margin-top:55px;
   font-size:12px;
   letter-spacing:3px;
-  color:#b3c5d8;
+  color:#9aafc3;
 }
 
 /* TRUST STRIP */
@@ -203,8 +190,6 @@ section{padding:100px 0}
   margin-top:12px;
   font-size:14px;
 }
-
-/* ABOUT */
 .about-grid{
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -219,8 +204,7 @@ section{padding:100px 0}
   background:#10243a;
 }
 .about-image img{
-  width:100%;
-  height:100%;
+  width:100%;height:100%;
   min-height:400px;
   object-fit:cover;
 }
@@ -230,11 +214,7 @@ section{padding:100px 0}
   margin:15px 0 22px;
 }
 .about-text h2 span{color:var(--blue)}
-.about-text p{
-  color:var(--muted);
-  margin-bottom:16px;
-  font-size:14px;
-}
+.about-text p{color:var(--muted);margin-bottom:16px;font-size:14px}
 .about-label{
   display:inline-block;
   padding:9px 14px;
@@ -263,7 +243,6 @@ section{padding:100px 0}
 .product-card:hover{
   transform:translateY(-8px);
   border-color:var(--blue);
-  box-shadow:0 15px 35px rgba(0,0,0,.22);
 }
 .product-card img{
   width:100%;
@@ -272,13 +251,6 @@ section{padding:100px 0}
   transition:.5s;
 }
 .product-card:hover img{transform:scale(1.05)}
-.product-card img.acb-photo{
-  object-fit:contain;
-  object-position:center;
-  background:#081727;
-  padding:9px;
-}
-.product-card:hover img.acb-photo{transform:none}
 .product-info{padding:23px}
 .product-info h3{font-size:19px;margin-bottom:8px}
 .product-info p{font-size:13px;color:var(--muted)}
@@ -304,19 +276,11 @@ section{padding:100px 0}
   background:#10243a;
 }
 .project-card img{
-  width:100%;
-  height:100%;
+  width:100%;height:100%;
   object-fit:cover;
   transition:.5s;
 }
 .project-card:hover img{transform:scale(1.07)}
-.project-card img.acb-photo{
-  object-fit:contain;
-  object-position:center;
-  background:#081727;
-  padding:12px;
-}
-.project-card:hover img.acb-photo{transform:none}
 .project-overlay{
   position:absolute;
   inset:0;
@@ -324,8 +288,7 @@ section{padding:100px 0}
   flex-direction:column;
   justify-content:flex-end;
   padding:27px;
-  background:linear-gradient(transparent 25%,rgba(3,12,24,.55) 65%,rgba(3,12,24,.96));
-  pointer-events:none;
+  background:linear-gradient(transparent,rgba(3,12,24,.95));
 }
 .project-overlay h3{font-size:21px}
 .project-overlay p{font-size:12px;color:#c0d0e1}
@@ -351,8 +314,7 @@ section{padding:100px 0}
 .service-icon{
   width:50px;height:50px;
   border-radius:8px;
-  display:grid;
-  place-items:center;
+  display:grid;place-items:center;
   background:#12395d;
   color:var(--cyan);
   font-size:25px;
@@ -372,11 +334,6 @@ section{padding:100px 0}
   background:#10243a;
   border:1px solid var(--border);
   border-radius:8px;
-  transition:.3s;
-}
-.why-card:hover{
-  border-color:var(--blue);
-  transform:translateY(-5px);
 }
 .why-card h3{font-size:15px;color:var(--cyan);margin-bottom:8px}
 .why-card p{font-size:12px;color:var(--muted)}
@@ -390,7 +347,6 @@ section{padding:100px 0}
 }
 .cta h2{font-size:clamp(27px,4vw,40px)}
 .cta p{color:#bdcddd;margin-top:10px}
-.cta .btn{margin-top:22px}
 
 /* CONTACT */
 .contact-grid{
@@ -404,63 +360,17 @@ section{padding:100px 0}
   border:1px solid var(--border);
   border-radius:10px;
 }
-.contact-info h3,.contact-card h3{
-  font-size:23px;
-  margin-bottom:20px;
-}
+.contact-info h3,.contact-card h3{font-size:23px;margin-bottom:20px}
 .contact-detail{
   padding:15px 0;
   border-bottom:1px solid var(--border);
   color:#c1d0df;
   font-size:14px;
 }
-.contact-detail strong{
-  color:white;
-  display:block;
-  margin-bottom:4px;
-}
+.contact-detail strong{color:white;display:block;margin-bottom:4px}
 .contact-detail a{color:var(--cyan)}
-.contact-card p{
-  color:var(--muted);
-  font-size:14px;
-  margin-bottom:17px;
-}
+.contact-card p{color:var(--muted);font-size:14px;margin-bottom:17px}
 .contact-card .btn{margin-top:8px}
-
-/* MAP AND INSTAGRAM LINKS */
-.social-location-links{
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-  margin-top:25px;
-}
-.social-location-btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  padding:13px 17px;
-  border-radius:6px;
-  font-size:12px;
-  font-weight:800;
-  transition:.3s;
-}
-.map-btn{
-  background:#173c5e;
-  border:1px solid #2c79b5;
-  color:#fff;
-}
-.map-btn i{color:#52c5ff;font-size:17px}
-.insta-btn{
-  background:linear-gradient(110deg,#833ab4,#fd1d1d,#fcb045);
-  color:#fff;
-  border:1px solid rgba(255,255,255,.2);
-}
-.insta-btn i{font-size:18px}
-.social-location-btn:hover{
-  transform:translateY(-4px);
-  box-shadow:0 8px 22px rgba(0,0,0,.25);
-}
 
 /* FOOTER */
 footer{
@@ -474,39 +384,9 @@ footer{
   gap:30px;
   flex-wrap:wrap;
 }
-.footer-content p{
-  color:var(--muted);
-  font-size:12px;
-  margin-top:10px;
-}
-.footer-links{
-  display:flex;
-  gap:20px;
-  flex-wrap:wrap;
-}
+.footer-content p{color:var(--muted);font-size:12px;margin-top:10px}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap}
 .footer-links a{font-size:12px;color:#c5d5e5}
-.footer-links a:hover{color:var(--cyan)}
-.footer-social{
-  display:flex;
-  gap:15px;
-  margin-top:15px;
-}
-.footer-social a{
-  width:38px;
-  height:38px;
-  display:grid;
-  place-items:center;
-  border-radius:50%;
-  background:#10243a;
-  border:1px solid var(--border);
-  color:var(--cyan);
-  transition:.3s;
-}
-.footer-social a:hover{
-  background:var(--blue);
-  color:white;
-  transform:translateY(-3px);
-}
 .copyright{
   border-top:1px solid var(--border);
   margin-top:30px;
@@ -529,12 +409,8 @@ footer{
   font-size:13px;
   font-weight:800;
   box-shadow:0 5px 25px rgba(0,0,0,.3);
-  transition:.3s;
 }
-.whatsapp:hover{
-  background:#0da85f;
-  transform:translateY(-3px);
-}
+.whatsapp:hover{background:#0da85f}
 
 /* ANIMATION */
 .reveal{
@@ -542,12 +418,8 @@ footer{
   transform:translateY(25px);
   transition:opacity .7s,transform .7s;
 }
-.reveal.show{
-  opacity:1;
-  transform:translateY(0);
-}
+.reveal.show{opacity:1;transform:translateY(0)}
 
-/* TABLET */
 @media(max-width:900px){
   .nav-links{gap:15px}
   .nav-links a{font-size:11px}
@@ -555,7 +427,6 @@ footer{
   .why-grid{grid-template-columns:repeat(2,1fr)}
 }
 
-/* MOBILE */
 @media(max-width:650px){
   .container{width:90%}
   .navbar{min-height:75px}
@@ -565,9 +436,7 @@ footer{
   .nav-links{
     display:none;
     position:absolute;
-    top:75px;
-    left:0;
-    width:100%;
+    top:75px;left:0;width:100%;
     padding:22px 5%;
     background:#091827;
     flex-direction:column;
@@ -579,17 +448,14 @@ footer{
   .nav-links a{font-size:14px}
   .hero{
     min-height:680px;
-    background-position:center;
+    background-position:60% center;
   }
   .hero-content{padding:90px 0}
   .hero h1{font-size:45px;letter-spacing:-2px}
   .hero p{font-size:14px}
   .hero-location{font-size:10px;letter-spacing:2px}
   section{padding:75px 0}
-  .about-grid,.contact-grid{
-    grid-template-columns:1fr;
-    gap:30px;
-  }
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
   .about-text h2{font-size:30px}
   .product-grid,.service-grid,.project-grid{grid-template-columns:1fr}
   .why-grid{grid-template-columns:1fr 1fr}
@@ -597,12 +463,6 @@ footer{
   .trust-items{justify-content:center}
   .buttons .btn{width:100%}
   .whatsapp{right:14px;bottom:15px}
-  .social-location-btn{flex:1 1 100%}
-}
-@media(max-width:380px){
-  .hero h1{font-size:39px}
-  .why-grid{grid-template-columns:1fr}
-  .logo{font-size:18px}
 }
 </style>
 </head>
@@ -631,11 +491,9 @@ footer{
 
 <main>
 
-<!-- HERO -->
 <section class="hero" id="home">
 <div class="container">
 <div class="hero-content reveal">
-
 <div class="eyebrow">ENGINEERING • QUALITY • RELIABILITY</div>
 
 <h1>
@@ -656,12 +514,10 @@ Professional electrical panel manufacturing and industrial electrical solutions.
 <div class="hero-location">
 WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 </div>
-
 </div>
 </div>
 </section>
 
-<!-- TRUST STRIP -->
 <div class="trust-strip">
 <div class="container trust-items">
 <span>⚡ ELECTRICAL PANEL SOLUTIONS</span>
@@ -671,10 +527,8 @@ WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 </div>
 </div>
 
-<!-- ABOUT -->
 <section id="about">
 <div class="container about-grid">
-
 <div class="about-image reveal">
 <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1000&q=85" alt="Industrial engineering workspace">
 </div>
@@ -691,14 +545,11 @@ WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 <br><br>
 <a href="#contact" class="btn">KNOW MORE →</a>
 </div>
-
 </div>
 </section>
 
-<!-- PRODUCTS -->
 <section class="products" id="products">
 <div class="container">
-
 <div class="section-heading reveal">
 <div class="eyebrow">OUR PRODUCTS</div>
 <h2>INDUSTRIAL <span>PANEL SOLUTIONS</span></h2>
@@ -708,7 +559,7 @@ WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 <div class="product-grid">
 
 <div class="product-card reveal">
-<img class="acb-photo" src="acb-panel.jpg.png" alt="Winner Electronics ACB panel">
+<img src="acb-panel.jpg.png" alt="Winner Electronics ACB panel">
 <div class="product-info">
 <h3>ACB PANELS</h3>
 <p>Air Circuit Breaker panels for industrial power distribution and protection applications.</p>
@@ -765,10 +616,8 @@ WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 </div>
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
 <div class="container">
-
 <div class="section-heading reveal">
 <div class="eyebrow">OUR WORK</div>
 <h2>PROJECT <span>SHOWCASE</span></h2>
@@ -776,9 +625,8 @@ WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 </div>
 
 <div class="project-grid">
-
 <div class="project-card reveal">
-<img class="acb-photo" src="acb-panel.jpg.png" alt="Winner Electronics ACB panel project">
+<img src="acb-panel.jpg.png" alt="Winner Electronics ACB panel project">
 <div class="project-overlay">
 <h3>ACB PANEL PROJECT</h3>
 <p>Winner Electronics • Ambad, Nashik</p>
@@ -792,15 +640,12 @@ WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 <p>Professional workmanship</p>
 </div>
 </div>
-
 </div>
 </div>
 </section>
 
-<!-- SERVICES -->
 <section class="services" id="services">
 <div class="container">
-
 <div class="section-heading reveal">
 <div class="eyebrow">WHAT WE DO</div>
 <h2>OUR <span>SERVICES</span></h2>
@@ -808,7 +653,6 @@ WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 </div>
 
 <div class="service-grid">
-
 <div class="service-card reveal">
 <div class="service-icon">⚡</div>
 <h3>PANEL MANUFACTURING</h3>
@@ -826,15 +670,12 @@ WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 <h3>MAINTENANCE</h3>
 <p>Panel inspection, maintenance and troubleshooting support.</p>
 </div>
-
 </div>
 </div>
 </section>
 
-<!-- WHY CHOOSE US -->
 <section id="why">
 <div class="container">
-
 <div class="section-heading reveal">
 <div class="eyebrow">OUR COMMITMENT</div>
 <h2>WHY CHOOSE <span>WINNER?</span></h2>
@@ -842,32 +683,26 @@ WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 </div>
 
 <div class="why-grid">
-
 <div class="why-card reveal">
 <h3>✓ QUALITY WORK</h3>
 <p>Attention to assembly, wiring and finishing quality.</p>
 </div>
-
 <div class="why-card reveal">
 <h3>✓ RELIABLE COMPONENTS</h3>
 <p>Focus on component quality and dependable solutions.</p>
 </div>
-
 <div class="why-card reveal">
 <h3>✓ SAFETY FOCUS</h3>
 <p>Importance given to organized and safe electrical work.</p>
 </div>
-
 <div class="why-card reveal">
 <h3>✓ CUSTOMER SUPPORT</h3>
 <p>Committed to customer satisfaction and service support.</p>
 </div>
-
 </div>
 </div>
 </section>
 
-<!-- CTA -->
 <div class="cta">
 <div class="container reveal">
 <h2>LET'S BUILD SOMETHING <span style="color:#52c5ff">RELIABLE.</span></h2>
@@ -876,10 +711,8 @@ WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 </div>
 </div>
 
-<!-- CONTACT -->
 <section id="contact">
 <div class="container">
-
 <div class="section-heading reveal">
 <div class="eyebrow">GET IN TOUCH</div>
 <h2>CONTACT <span>US</span></h2>
@@ -887,87 +720,45 @@ WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 </div>
 
 <div class="contact-grid">
-
 <div class="contact-info reveal">
 <h3>WINNER ELECTRONICS</h3>
 
 <div class="contact-detail">
-<strong><i class="fa-solid fa-location-dot"></i> OUR LOCATION</strong>
+<strong>📍 OUR LOCATION</strong>
 W-178, Ambad, Nashik - 422010, Maharashtra, India
 </div>
 
 <div class="contact-detail">
-<strong><i class="fa-solid fa-phone"></i> PHONE NUMBER</strong>
+<strong>📞 PHONE NUMBER</strong>
 <a href="tel:+919822256267">+91 98222 56267</a>
 </div>
 
 <div class="contact-detail">
-<strong><i class="fa-solid fa-envelope"></i> EMAIL ADDRESS</strong>
+<strong>✉ EMAIL ADDRESS</strong>
 <a href="mailto:winnerelect@gmail.com">winnerelect@gmail.com</a>
 </div>
-
-<!-- GOOGLE MAPS AND INSTAGRAM -->
-<div class="social-location-links">
-
-<a class="social-location-btn map-btn"
-href="https://maps.app.goo.gl/MUJdeu5w33Nj8GFX6"
-target="_blank"
-rel="noopener noreferrer">
-<i class="fa-solid fa-map-location-dot"></i>
-VIEW ON GOOGLE MAPS
-</a>
-
-<a class="social-location-btn insta-btn"
-href="https://www.instagram.com/winner_electronics_nashik?lqvp=M2ZoczB5emx3aHlk"
-target="_blank"
-rel="noopener noreferrer">
-<i class="fa-brands fa-instagram"></i>
-FOLLOW ON INSTAGRAM
-</a>
-
-</div>
-
 </div>
 
 <div class="contact-card reveal">
 <h3>HAVE A PROJECT IN MIND?</h3>
 <p>Tell us about your industrial electrical panel requirements. Contact our team to discuss your project.</p>
 
-<a class="btn"
-href="https://wa.me/919822256267?text=Hello%20Winner%20Electronics%2C%20I%20am%20interested%20in%20your%20electrical%20panel%20solutions."
-target="_blank"
-rel="noopener noreferrer">
+<a class="btn" href="https://wa.me/919822256267?text=Hello%20Winner%20Electronics%2C%20I%20am%20interested%20in%20your%20electrical%20panel%20solutions.">
 CHAT ON WHATSAPP →
 </a>
 </div>
-
 </div>
 </div>
 </section>
 
 </main>
 
-<!-- FOOTER -->
 <footer>
 <div class="container">
-
 <div class="footer-content">
-
 <div>
 <div class="logo">WINNER <span>ELECTRONICS</span></div>
 <p>Industrial Electrical Solutions | Ambad, Nashik</p>
-
-<div class="footer-social">
-<a href="https://maps.app.goo.gl/MUJdeu5w33Nj8GFX6" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
-<i class="fa-solid fa-location-dot"></i>
-</a>
-<a href="https://www.instagram.com/winner_electronics_nashik?lqvp=M2ZoczB5emx3aHlk" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-<i class="fa-brands fa-instagram"></i>
-</a>
-<a href="https://wa.me/919822256267" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-<i class="fa-brands fa-whatsapp"></i>
-</a>
-</div>
 </div>
 
 <div class="footer-links">
@@ -975,25 +766,18 @@ CHAT ON WHATSAPP →
 <a href="#about">About</a>
 <a href="#products">Products</a>
 <a href="#projects">Projects</a>
-<a href="#services">Services</a>
 <a href="#contact">Contact</a>
 </div>
-
 </div>
 
 <div class="copyright">
 © 2026 WINNER ELECTRONICS. All Rights Reserved.
 </div>
-
 </div>
 </footer>
 
-<!-- FLOATING WHATSAPP -->
-<a class="whatsapp"
-href="https://wa.me/919822256267"
-target="_blank"
-rel="noopener noreferrer">
-<i class="fa-brands fa-whatsapp"></i> WHATSAPP ↗
+<a class="whatsapp" href="https://wa.me/919822256267" target="_blank">
+WHATSAPP ↗
 </a>
 
 <script>
@@ -1002,8 +786,7 @@ const navLinks = document.getElementById("navLinks");
 
 menuBtn.addEventListener("click",()=>{
   navLinks.classList.toggle("active");
-  menuBtn.textContent =
-    navLinks.classList.contains("active") ? "✕" : "☰";
+  menuBtn.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
 });
 
 document.querySelectorAll(".nav-links a").forEach(link=>{
@@ -1022,9 +805,7 @@ const observer = new IntersectionObserver(entries=>{
   });
 },{threshold:0.12});
 
-document.querySelectorAll(".reveal").forEach(el=>{
-  observer.observe(el);
-});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 </script>
 
 </body>
