@@ -4,296 +4,468 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#06111f">
-<meta name="description" content="Winner Electronics - Industrial Electrical Panel Manufacturing and Automation Solutions, Ambad Nashik.">
-<title>Winner Electronics | Premium Industrial Solutions</title>
+<meta name="theme-color" content="#071321">
+<meta name="description" content="Winner Electronics, Nashik - Industrial Electrical Panels, Automation, Manufacturing and Maintenance Solutions.">
+
+<title>WINNER ELECTRONICS | Industrial Electrical Solutions</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
 :root {
---bg:#06111f;
---bg2:#0b1d30;
---card:#10243a;
---blue:#249cff;
---cyan:#58d5ff;
---white:#f4f8ff;
---muted:#a8b8ca;
---line:rgba(255,255,255,.12);
+  --bg:#071321;
+  --bg2:#0b1b2d;
+  --card:#10243a;
+  --blue:#249cff;
+  --cyan:#52c5ff;
+  --white:#f4f8ff;
+  --muted:#a8b8ca;
+  --border:rgba(255,255,255,.10);
 }
+
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{
-font-family:Inter,Arial,sans-serif;
-background:var(--bg);
-color:var(--white);
-line-height:1.7;
+  font-family:Inter,Arial,sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  line-height:1.7;
 }
 a{text-decoration:none;color:inherit}
-.container{width:90%;max-width:1180px;margin:auto}
+img{max-width:100%;display:block}
+.container{width:88%;max-width:1250px;margin:auto}
 
-/* NAVIGATION */
+/* HEADER */
+
 header{
-position:sticky;top:0;z-index:100;
-background:rgba(5,15,28,.94);
-backdrop-filter:blur(15px);
-border-bottom:1px solid var(--line);
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(7,19,33,.94);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid var(--border);
 }
-.nav{
-height:85px;display:flex;align-items:center;
-justify-content:space-between;gap:20px;
+.navbar{
+  min-height:85px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
 }
-.logo{font-size:23px;font-weight:900;letter-spacing:.5px}
+.logo{
+  font-size:25px;
+  font-weight:900;
+  letter-spacing:-1px;
+}
 .logo span{color:var(--blue)}
 .logo small{
-display:block;font-size:9px;letter-spacing:4px;
-color:var(--muted);margin-top:3px;
+  display:block;
+  font-size:10px;
+  letter-spacing:5px;
+  color:var(--muted);
+  font-weight:700;
 }
-nav{display:flex;gap:25px}
-nav a{font-size:13px;color:#d6e2ef;transition:.2s}
-nav a:hover{color:var(--cyan)}
-.nav-btn,.btn{
-display:inline-block;padding:14px 23px;
-background:linear-gradient(120deg,#168cf4,#35b5ff);
-border-radius:5px;font-size:12px;
-font-weight:800;letter-spacing:.5px;
-transition:.25s;
+.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links a{
+  font-size:13px;
+  font-weight:600;
+  color:#d9e5f3;
+  transition:.3s;
 }
-.nav-btn:hover,.btn:hover{transform:translateY(-3px)}
-.menu{display:none;background:none;color:white;
-border:1px solid var(--line);padding:8px 12px;
-font-size:23px;border-radius:5px}
+.nav-links a:hover{color:var(--blue)}
+.nav-contact{
+  background:var(--blue);
+  padding:11px 19px;
+  border-radius:5px;
+  color:white!important;
+}
+.menu-btn{
+  display:none;
+  font-size:28px;
+  border:0;
+  background:none;
+  color:white;
+  cursor:pointer;
+}
 
 /* HERO */
+
 .hero{
-min-height:690px;display:flex;align-items:center;
-position:relative;overflow:hidden;
-background:
-radial-gradient(ellipse at 85% 40%,#123c61 0%,transparent 40%),
-linear-gradient(115deg,#06111f,#0b2036);
-border-bottom:1px solid var(--line);
+  min-height:690px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  background:
+    linear-gradient(90deg,rgba(4,14,27,.98),rgba(4,18,34,.82) 55%,rgba(4,18,34,.45)),
+    url("https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=2000&q=85")
+    center/cover no-repeat;
 }
 .hero:after{
-content:"";position:absolute;width:500px;height:500px;
-right:-150px;top:80px;border:1px solid #249cff33;
-border-radius:50%;box-shadow:0 0 0 45px #249cff09,
-0 0 0 90px #249cff08;
+  content:"";
+  position:absolute;
+  width:500px;height:500px;
+  right:-180px;top:100px;
+  background:var(--blue);
+  filter:blur(180px);
+  opacity:.15;
 }
-.hero-content{position:relative;z-index:2;max-width:750px;padding:100px 0}
+.hero-content{position:relative;z-index:2;padding:100px 0;max-width:780px}
 .eyebrow{
-color:var(--cyan);font-size:11px;
-font-weight:800;letter-spacing:4px;
-text-transform:uppercase;
+  color:var(--cyan);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:5px;
+  text-transform:uppercase;
 }
-h1{
-font-size:clamp(43px,6vw,76px);
-line-height:1.08;letter-spacing:-2px;
-margin:22px 0;
+.hero h1{
+  font-size:clamp(42px,6vw,76px);
+  line-height:1.08;
+  font-weight:900;
+  letter-spacing:-3px;
+  margin:24px 0;
 }
-h1 span,.blue{color:var(--blue)}
+.hero h1 span{color:var(--blue)}
 .hero p{
-max-width:620px;color:#c1d0df;
-font-size:17px;line-height:1.9;
+  max-width:650px;
+  font-size:17px;
+  color:#c0d0e1;
 }
-.actions{display:flex;gap:15px;flex-wrap:wrap;margin-top:32px}
-.btn-outline{
-border:1px solid var(--blue);
-background:transparent;
+.buttons{display:flex;gap:15px;flex-wrap:wrap;margin-top:35px}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:15px 25px;
+  border-radius:5px;
+  background:var(--blue);
+  color:white;
+  font-weight:800;
+  font-size:13px;
+  transition:.3s;
 }
-.location{
-margin-top:42px;color:#9eb2c6;
-font-size:11px;letter-spacing:3px;
+.btn:hover{background:#0879d0;transform:translateY(-3px)}
+.btn-outline{background:transparent;border:1px solid var(--blue)}
+.hero-location{
+  margin-top:55px;
+  font-size:12px;
+  letter-spacing:3px;
+  color:#9aafc3;
+}
+
+/* TRUST STRIP */
+
+.trust-strip{
+  background:#0c1d30;
+  border-block:1px solid var(--border);
+  padding:23px 0;
+}
+.trust-items{
+  display:flex;
+  justify-content:space-around;
+  gap:20px;
+  flex-wrap:wrap;
+  color:#d5e5f4;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:1px;
 }
 
 /* SECTIONS */
-.section{padding:95px 0}
-.section-head{
-text-align:center;max-width:720px;
-margin:0 auto 48px;
-}
-.section-head h2{
-font-size:clamp(30px,4vw,45px);
-line-height:1.2;margin:13px 0;
-}
-.section-head p{color:var(--muted);font-size:14px}
-.alt{background:#091827}
 
-/* ABOUT */
+section{padding:100px 0}
+.section-heading{text-align:center;margin-bottom:50px}
+.section-heading .eyebrow{margin-bottom:12px}
+.section-heading h2{
+  font-size:clamp(29px,4vw,43px);
+  line-height:1.2;
+  font-weight:900;
+}
+.section-heading h2 span{color:var(--blue)}
+.section-heading p{
+  color:var(--muted);
+  margin-top:12px;
+  font-size:14px;
+}
 .about-grid{
-display:grid;grid-template-columns:1fr 1fr;
-gap:55px;align-items:center;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
 }
-.about h2{font-size:39px;line-height:1.2;margin:15px 0}
-.about p{color:var(--muted);margin-bottom:15px;font-size:14px}
-.about-visual{
-min-height:340px;border-radius:13px;
-border:1px solid #28547b;
-background:
-radial-gradient(circle at 50% 45%,#164d78,#0a1b2d 70%);
-display:flex;flex-direction:column;
-justify-content:center;align-items:center;
-text-align:center;padding:35px;
+.about-image{
+  position:relative;
+  min-height:400px;
+  border-radius:12px;
+  overflow:hidden;
+  background:#10243a;
 }
-.about-visual .bolt{font-size:75px;color:var(--cyan)}
-.about-visual strong{font-size:25px;letter-spacing:1px}
-.about-visual p{margin-top:10px;color:var(--cyan)}
-
-/* HIGHLIGHTS */
-.highlights{
-background:#0a1b2d;
-border-block:1px solid var(--line);
-padding:28px 0;
+.about-image img{
+  width:100%;height:100%;
+  min-height:400px;
+  object-fit:cover;
 }
-.highlight-grid{
-display:grid;grid-template-columns:repeat(3,1fr);
-text-align:center;gap:20px;
+.about-text h2{
+  font-size:37px;
+  line-height:1.2;
+  margin:15px 0 22px;
 }
-.highlight-grid strong{font-size:14px}
-.highlight-grid p{font-size:11px;color:var(--muted)}
+.about-text h2 span{color:var(--blue)}
+.about-text p{color:var(--muted);margin-bottom:16px;font-size:14px}
+.about-label{
+  display:inline-block;
+  padding:9px 14px;
+  background:#112b45;
+  border:1px solid #254968;
+  border-radius:5px;
+  color:var(--cyan);
+  font-size:12px;
+  font-weight:700;
+}
 
 /* PRODUCTS */
-.cards{
-display:grid;grid-template-columns:repeat(3,1fr);
-gap:20px;
+
+.products{background:#0a1929}
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:23px;
 }
-.card{
-padding:28px;background:linear-gradient(145deg,#112b45,#0b1b2d);
-border:1px solid var(--line);
-border-radius:10px;transition:.3s;
+.product-card{
+  background:#10243a;
+  border:1px solid var(--border);
+  border-radius:9px;
+  overflow:hidden;
+  transition:.35s;
 }
-.card:hover{
-transform:translateY(-6px);
-border-color:var(--blue);
-box-shadow:0 15px 35px #0005;
+.product-card:hover{
+  transform:translateY(-8px);
+  border-color:var(--blue);
 }
-.icon{
-width:48px;height:48px;display:grid;
-place-items:center;background:#249cff1c;
-border-radius:9px;font-size:24px;
-margin-bottom:17px;
+.product-card img{
+  width:100%;
+  height:215px;
+  object-fit:cover;
+  transition:.5s;
 }
-.card h3{font-size:18px;margin-bottom:9px}
-.card p{font-size:13px;color:var(--muted)}
+.product-card:hover img{transform:scale(1.05)}
+.product-info{padding:23px}
+.product-info h3{font-size:19px;margin-bottom:8px}
+.product-info p{font-size:13px;color:var(--muted)}
+.product-info a{
+  display:inline-block;
+  margin-top:15px;
+  color:var(--cyan);
+  font-size:12px;
+  font-weight:800;
+}
 
 /* PROJECTS */
+
 .project-grid{
-display:grid;grid-template-columns:repeat(3,1fr);
-gap:18px;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
 }
-.project{
-min-height:220px;border:1px solid var(--line);
-border-radius:10px;overflow:hidden;
-background:linear-gradient(145deg,#163a5a,#091827);
-display:flex;align-items:end;padding:22px;
-position:relative;
+.project-card{
+  position:relative;
+  height:310px;
+  overflow:hidden;
+  border-radius:9px;
+  background:#10243a;
 }
-.project:before{
-content:"⚡";position:absolute;
-font-size:90px;right:25px;top:20px;
-color:#58d5ff25;
+.project-card img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:.5s;
 }
-.project small{
-color:var(--cyan);font-size:10px;
-letter-spacing:2px;
+.project-card:hover img{transform:scale(1.07)}
+.project-overlay{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  padding:27px;
+  background:linear-gradient(transparent,rgba(3,12,24,.95));
 }
-.project h3{font-size:18px;margin-top:5px}
-.project p{font-size:12px;color:var(--muted)}
-.project-content{position:relative;z-index:2}
+.project-overlay h3{font-size:21px}
+.project-overlay p{font-size:12px;color:#c0d0e1}
 
 /* SERVICES */
+
+.services{background:#0a1929}
 .service-grid{
-display:grid;grid-template-columns:repeat(3,1fr);
-gap:18px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
 }
-.service{
-padding:26px;border-left:3px solid var(--blue);
-background:#10243a;border-radius:0 8px 8px 0;
+.service-card{
+  padding:30px;
+  border:1px solid var(--border);
+  border-radius:9px;
+  background:#10243a;
+  transition:.3s;
 }
-.service h3{font-size:17px;margin-bottom:8px}
-.service p{font-size:13px;color:var(--muted)}
+.service-card:hover{
+  border-color:var(--blue);
+  transform:translateY(-5px);
+}
+.service-icon{
+  width:50px;height:50px;
+  border-radius:8px;
+  display:grid;place-items:center;
+  background:#12395d;
+  color:var(--cyan);
+  font-size:25px;
+  margin-bottom:20px;
+}
+.service-card h3{font-size:18px;margin-bottom:10px}
+.service-card p{font-size:13px;color:var(--muted)}
 
 /* WHY US */
+
 .why-grid{
-display:grid;grid-template-columns:repeat(4,1fr);
-gap:15px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
 }
-.why{
-padding:23px;background:#10243a;
-border:1px solid var(--line);border-radius:9px;
+.why-card{
+  padding:25px 20px;
+  background:#10243a;
+  border:1px solid var(--border);
+  border-radius:8px;
 }
-.why b{display:block;color:var(--cyan);margin-bottom:8px}
-.why p{font-size:12px;color:var(--muted)}
+.why-card h3{font-size:15px;color:var(--cyan);margin-bottom:8px}
+.why-card p{font-size:12px;color:var(--muted)}
+
+/* CTA */
+
+.cta{
+  padding:65px 0;
+  background:linear-gradient(110deg,#0c3155,#0b1b2d);
+  border-block:1px solid #23486a;
+  text-align:center;
+}
+.cta h2{font-size:clamp(27px,4vw,40px)}
+.cta p{color:#bdcddd;margin-top:10px}
 
 /* CONTACT */
-.contact-box{
-display:grid;grid-template-columns:1fr 1fr;
-gap:35px;padding:40px;
-background:linear-gradient(130deg,#102e4b,#0b1b2d);
-border:1px solid #249cff44;border-radius:13px;
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
 }
-.contact-box h2{font-size:35px;line-height:1.2;margin:15px 0}
-.contact-box p{font-size:14px;color:var(--muted)}
-.details{display:grid;gap:13px}
-.detail{
-padding:15px;background:#06111f88;
-border:1px solid var(--line);border-radius:7px;
-font-size:13px;
+.contact-info,.contact-card{
+  padding:32px;
+  background:#10243a;
+  border:1px solid var(--border);
+  border-radius:10px;
 }
-.detail span{
-display:block;font-size:10px;
-letter-spacing:2px;color:var(--cyan);
-margin-bottom:5px;
+.contact-info h3,.contact-card h3{font-size:23px;margin-bottom:20px}
+.contact-detail{
+  padding:15px 0;
+  border-bottom:1px solid var(--border);
+  color:#c1d0df;
+  font-size:14px;
 }
-.detail a:hover{color:var(--cyan)}
+.contact-detail strong{color:white;display:block;margin-bottom:4px}
+.contact-detail a{color:var(--cyan)}
+.contact-card p{color:var(--muted);font-size:14px;margin-bottom:17px}
+.contact-card .btn{margin-top:8px}
 
 /* FOOTER */
+
 footer{
-background:#040b13;padding:27px 0;
-border-top:1px solid var(--line);
-color:#91a5ba;font-size:12px;
+  background:#040c16;
+  border-top:1px solid var(--border);
+  padding:40px 0 25px;
 }
-.footer-row{
-display:flex;justify-content:space-between;
-gap:15px;flex-wrap:wrap;
+.footer-content{
+  display:flex;
+  justify-content:space-between;
+  gap:30px;
+  flex-wrap:wrap;
 }
-footer strong{color:var(--blue)}
-.whatsapp{
-position:fixed;right:20px;bottom:20px;
-z-index:90;background:#19c879;color:#04150d;
-padding:14px 21px;border-radius:35px;
-font-size:12px;font-weight:900;
-box-shadow:0 8px 25px #19c87944;
+.footer-content p{color:var(--muted);font-size:12px;margin-top:10px}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap}
+.footer-links a{font-size:12px;color:#c5d5e5}
+.copyright{
+  border-top:1px solid var(--border);
+  margin-top:30px;
+  padding-top:20px;
+  text-align:center;
+  color:#8296aa;
+  font-size:11px;
 }
 
-@media(max-width:850px){
-nav{gap:13px}
-.nav-btn{display:none}
-.cards,.project-grid,.service-grid{grid-template-columns:repeat(2,1fr)}
-.why-grid{grid-template-columns:repeat(2,1fr)}
+/* WHATSAPP */
+
+.whatsapp{
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  z-index:900;
+  padding:15px 22px;
+  border-radius:40px;
+  background:#16c878;
+  color:white;
+  font-size:13px;
+  font-weight:800;
+  box-shadow:0 5px 25px rgba(0,0,0,.3);
 }
-@media(max-width:620px){
-.nav{height:73px}
-.logo{font-size:19px}
-.logo small{font-size:8px}
-.menu{display:block}
-nav{
-display:none;position:absolute;top:73px;
-left:0;right:0;background:#071321;
-padding:20px 6%;flex-direction:column;
-border-bottom:1px solid var(--line);
+.whatsapp:hover{background:#0da85f}
+
+/* ANIMATION */
+
+.reveal{
+  opacity:0;
+  transform:translateY(25px);
+  transition:opacity .7s,transform .7s;
 }
-nav.open{display:flex}
-.hero{min-height:650px}
-.hero-content{padding:85px 0}
-.hero p{font-size:15px}
-.section{padding:70px 0}
-.about-grid,.contact-box{grid-template-columns:1fr;gap:25px}
-.cards,.project-grid,.service-grid{grid-template-columns:1fr}
-.why-grid{grid-template-columns:1fr 1fr}
-.highlight-grid{grid-template-columns:1fr;gap:14px}
-.contact-box{padding:25px}
-.location{font-size:9px;letter-spacing:2px}
+.reveal.show{opacity:1;transform:translateY(0)}
+
+@media(max-width:900px){
+  .nav-links{gap:15px}
+  .nav-links a{font-size:11px}
+  .product-grid,.service-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:650px){
+  .container{width:90%}
+  .navbar{min-height:75px}
+  .logo{font-size:20px}
+  .logo small{font-size:8px;letter-spacing:4px}
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:75px;left:0;width:100%;
+    padding:22px 5%;
+    background:#091827;
+    flex-direction:column;
+    align-items:stretch;
+    gap:20px;
+    border-bottom:1px solid var(--border);
+  }
+  .nav-links.active{display:flex}
+  .nav-links a{font-size:14px}
+  .hero{min-height:680px;background-position:60% center}
+  .hero-content{padding:90px 0}
+  .hero h1{font-size:45px;letter-spacing:-2px}
+  .hero p{font-size:14px}
+  .hero-location{font-size:10px;letter-spacing:2px}
+  section{padding:75px 0}
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
+  .about-text h2{font-size:30px}
+  .product-grid,.service-grid,.project-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .project-card{height:250px}
+  .trust-items{justify-content:center}
+  .buttons .btn{width:100%}
+  .whatsapp{right:14px;bottom:15px}
 }
 </style>
 </head>
@@ -301,37 +473,37 @@ nav.open{display:flex}
 <body>
 
 <header>
-<div class="container nav">
-<a class="logo" href="#home">
-WINNER <span>ELECTRONICS</span>
-<small>INDUSTRIAL SOLUTIONS</small>
-</a>
+<div class="container navbar">
+  <a href="#home" class="logo">
+    WINNER <span>ELECTRONICS</span>
+    <small>INDUSTRIAL SOLUTIONS</small>
+  </a>
 
-<button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#products">Products</a>
-<a href="#projects">Projects</a>
-<a href="#services">Services</a>
-<a href="#contact">Contact</a>
-</nav>
-
-<a class="nav-btn" href="#contact">GET IN TOUCH ↗</a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#products">PRODUCTS</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#services">SERVICES</a>
+    <a href="#contact" class="nav-contact">CONTACT US</a>
+  </nav>
 </div>
 </header>
 
 <main>
 
 <!-- HERO -->
+
 <section class="hero" id="home">
 <div class="container">
-<div class="hero-content">
-<div class="eyebrow">Engineering • Quality • Reliability</div>
+<div class="hero-content reveal">
+<div class="eyebrow">ENGINEERING • QUALITY • RELIABILITY</div>
 
 <h1>
-POWERING INDUSTRIES WITH
+POWERING<br>
+INDUSTRIES WITH<br>
 <span>PRECISION.</span>
 </h1>
 
@@ -339,160 +511,152 @@ POWERING INDUSTRIES WITH
 Professional electrical panel manufacturing and industrial electrical solutions. Built around quality workmanship, organized wiring and dependable service.
 </p>
 
-<div class="actions">
+<div class="buttons">
 <a href="#projects" class="btn">EXPLORE OUR PROJECTS →</a>
 <a href="#contact" class="btn btn-outline">GET IN TOUCH</a>
 </div>
 
-<div class="location">
-WINNER ELECTRONICS | AMBAD, NASHIK, INDIA
+<div class="hero-location">
+WINNER ELECTRONICS &nbsp;|&nbsp; AMBAD, NASHIK, INDIA
 </div>
 </div>
 </div>
 </section>
+
+<div class="trust-strip">
+<div class="container trust-items">
+<span>⚡ ELECTRICAL PANEL SOLUTIONS</span>
+<span>✓ QUALITY WORKMANSHIP</span>
+<span>⚙ INDUSTRIAL APPLICATIONS</span>
+<span>◆ CUSTOMER SUPPORT</span>
+</div>
+</div>
 
 <!-- ABOUT -->
-<section class="section" id="about">
+
+<section id="about">
 <div class="container about-grid">
-<div class="about">
-<div class="eyebrow">About Our Company</div>
-<h2>Building Reliable <span class="blue">Electrical Solutions.</span></h2>
-
-<p>
-Welcome to Winner Electronics. We are focused on industrial electrical panel manufacturing, panel assembly and electrical solutions.
-</p>
-
-<p>
-We believe in quality workmanship, organized wiring, dependable components and professional service.
-</p>
-
-<p>
-Our aim is to provide reliable solutions while building long-term relationships with our customers.
-</p>
-
-<a href="#contact" class="btn">KNOW MORE →</a>
+<div class="about-image reveal">
+<img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1000&q=85" alt="Industrial engineering workspace">
 </div>
 
-<div class="about-visual">
-<div class="bolt">⚡</div>
-<strong>WINNER ELECTRONICS</strong>
-<p>QUALITY • SAFETY • RELIABILITY</p>
+<div class="about-text reveal">
+<div class="eyebrow">ABOUT OUR COMPANY</div>
+<h2>WELCOME TO <span>WINNER ELECTRONICS</span></h2>
+
+<p>
+Winner Electronics is dedicated to providing industrial electrical panel solutions and related electrical services.
+</p>
+
+<p>
+Our focus is on organized panel assembly, quality wiring workmanship, reliable components and professional finishing.
+</p>
+
+<p>
+We aim to support industrial electrical requirements through dependable solutions and customer-focused service.
+</p>
+
+<div class="about-label">QUALITY • SAFETY • RELIABILITY</div>
+<br><br>
+<a href="#contact" class="btn">KNOW MORE →</a>
 </div>
 </div>
 </section>
 
-<div class="highlights">
-<div class="container highlight-grid">
-<div><strong>QUALITY WORKMANSHIP</strong><p>Attention to every detail</p></div>
-<div><strong>INDUSTRIAL SOLUTIONS</strong><p>Panel and automation solutions</p></div>
-<div><strong>CUSTOMER FOCUS</strong><p>Service and support</p></div>
-</div>
-</div>
-
 <!-- PRODUCTS -->
-<section class="section alt" id="products">
+
+<section class="products" id="products">
 <div class="container">
-<div class="section-head">
-<div class="eyebrow">Our Products</div>
-<h2>Electrical <span class="blue">Panel Solutions</span></h2>
-<p>Professional solutions for industrial electrical applications.</p>
+<div class="section-heading reveal">
+<div class="eyebrow">OUR PRODUCTS</div>
+<h2>INDUSTRIAL <span>PANEL SOLUTIONS</span></h2>
+<p>Electrical panel solutions for industrial applications.</p>
 </div>
 
-<div class="cards">
-<div class="card">
-<div class="icon">⚡</div>
-<h3>PCC Panels</h3>
-<p>Power Control Centre panels for electrical power distribution.</p>
+<div class="product-grid">
+
+<div class="product-card reveal">
+<img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80" alt="Industrial power control">
+<div class="product-info">
+<h3>PCC PANELS</h3>
+<p>Power Control Centre panels for industrial power distribution applications.</p>
+<a href="#contact">ENQUIRE NOW →</a>
+</div>
 </div>
 
-<div class="card">
-<div class="icon">⚙️</div>
-<h3>MCC Panels</h3>
-<p>Motor Control Centre panels for industrial motor control.</p>
+<div class="product-card reveal">
+<img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=80" alt="Industrial motor control">
+<div class="product-info">
+<h3>MCC PANELS</h3>
+<p>Motor Control Centre panels for industrial motor control applications.</p>
+<a href="#contact">ENQUIRE NOW →</a>
+</div>
 </div>
 
-<div class="card">
-<div class="icon">🔋</div>
-<h3>APFC Panels</h3>
+<div class="product-card reveal">
+<img src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&w=800&q=80" alt="Electrical automation">
+<div class="product-info">
+<h3>PLC & AUTOMATION</h3>
+<p>Electrical control and automation panel solutions.</p>
+<a href="#contact">ENQUIRE NOW →</a>
+</div>
+</div>
+
+<div class="product-card reveal">
+<img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80" alt="Electrical equipment">
+<div class="product-info">
+<h3>APFC PANELS</h3>
 <p>Automatic Power Factor Control panel solutions.</p>
+<a href="#contact">ENQUIRE NOW →</a>
+</div>
 </div>
 
-<div class="card">
-<div class="icon">🖥️</div>
-<h3>PLC & Automation Panels</h3>
-<p>Industrial control and automation panel solutions.</p>
+<div class="product-card reveal">
+<img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80" alt="Electrical engineering">
+<div class="product-info">
+<h3>DISTRIBUTION PANELS</h3>
+<p>Electrical power distribution solutions for different requirements.</p>
+<a href="#contact">ENQUIRE NOW →</a>
+</div>
 </div>
 
-<div class="card">
-<div class="icon">🔌</div>
-<h3>Distribution Panels</h3>
-<p>Electrical distribution panels for different requirements.</p>
+<div class="product-card reveal">
+<img src="https://images.unsplash.com/photo-1581092335878-2d9ff86ca2bf?auto=format&fit=crop&w=800&q=80" alt="Industrial electrical systems">
+<div class="product-info">
+<h3>CUSTOM PANELS</h3>
+<p>Panel solutions based on individual project requirements.</p>
+<a href="#contact">ENQUIRE NOW →</a>
+</div>
 </div>
 
-<div class="card">
-<div class="icon">🏭</div>
-<h3>Custom Panels</h3>
-<p>Panel solutions based on project requirements.</p>
-</div>
 </div>
 </div>
 </section>
 
 <!-- PROJECTS -->
-<section class="section" id="projects">
+
+<section id="projects">
 <div class="container">
-<div class="section-head">
-<div class="eyebrow">Our Work</div>
-<h2>Projects & <span class="blue">Gallery</span></h2>
-<p>A closer look at our industrial electrical solutions.</p>
+<div class="section-heading reveal">
+<div class="eyebrow">OUR WORK</div>
+<h2>PROJECT <span>SHOWCASE</span></h2>
+<p>A glimpse of industrial electrical panel solutions and workmanship.</p>
 </div>
 
 <div class="project-grid">
-<div class="project">
-<div class="project-content">
-<small>POWER DISTRIBUTION</small>
-<h3>PCC Panel</h3>
-<p>Industrial power distribution solutions</p>
+<div class="project-card reveal">
+<img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=85" alt="Industrial electrical project">
+<div class="project-overlay">
+<h3>INDUSTRIAL PANEL SYSTEMS</h3>
+<p>Electrical panel solutions</p>
 </div>
 </div>
 
-<div class="project">
-<div class="project-content">
-<small>MOTOR CONTROL</small>
-<h3>MCC Panel</h3>
-<p>Motor control applications</p>
-</div>
-</div>
-
-<div class="project">
-<div class="project-content">
-<small>AUTOMATION</small>
-<h3>PLC Panel</h3>
-<p>Industrial automation solutions</p>
-</div>
-</div>
-
-<div class="project">
-<div class="project-content">
-<small>POWER FACTOR</small>
-<h3>APFC Panel</h3>
-<p>Power factor correction</p>
-</div>
-</div>
-
-<div class="project">
-<div class="project-content">
-<small>ELECTRICAL SYSTEMS</small>
-<h3>Control Panels</h3>
-<p>Industrial control solutions</p>
-</div>
-</div>
-
-<div class="project">
-<div class="project-content">
-<small>ENGINEERING</small>
-<h3>Panel Assembly</h3>
-<p>Quality assembly and wiring</p>
+<div class="project-card reveal">
+<img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1000&q=85" alt="Electrical engineering project">
+<div class="project-overlay">
+<h3>ELECTRICAL ENGINEERING</h3>
+<p>Professional workmanship</p>
 </div>
 </div>
 </div>
@@ -500,27 +664,31 @@ Our aim is to provide reliable solutions while building long-term relationships 
 </section>
 
 <!-- SERVICES -->
-<section class="section alt" id="services">
+
+<section class="services" id="services">
 <div class="container">
-<div class="section-head">
-<div class="eyebrow">What We Do</div>
-<h2>Our <span class="blue">Services</span></h2>
-<p>Electrical panel services with attention to quality and detail.</p>
+<div class="section-heading reveal">
+<div class="eyebrow">WHAT WE DO</div>
+<h2>OUR <span>SERVICES</span></h2>
+<p>Electrical services with attention to quality and reliability.</p>
 </div>
 
 <div class="service-grid">
-<div class="service">
-<h3>01. Panel Manufacturing</h3>
-<p>Panel assembly, component mounting and wiring workmanship.</p>
+<div class="service-card reveal">
+<div class="service-icon">⚡</div>
+<h3>PANEL MANUFACTURING</h3>
+<p>Panel assembly, mounting, wiring and finishing services.</p>
 </div>
 
-<div class="service">
-<h3>02. Panel Installation</h3>
-<p>Electrical panel installation and project support.</p>
+<div class="service-card reveal">
+<div class="service-icon">⚙</div>
+<h3>PANEL INSTALLATION</h3>
+<p>Electrical panel installation and related support services.</p>
 </div>
 
-<div class="service">
-<h3>03. Maintenance</h3>
+<div class="service-card reveal">
+<div class="service-icon">🛠</div>
+<h3>MAINTENANCE</h3>
 <p>Panel inspection, maintenance and troubleshooting support.</p>
 </div>
 </div>
@@ -528,87 +696,146 @@ Our aim is to provide reliable solutions while building long-term relationships 
 </section>
 
 <!-- WHY CHOOSE US -->
-<section class="section">
+
+<section id="why">
 <div class="container">
-<div class="section-head">
-<div class="eyebrow">Our Commitment</div>
-<h2>Why Choose <span class="blue">Winner?</span></h2>
-<p>Our focus is on dependable electrical solutions.</p>
+<div class="section-heading reveal">
+<div class="eyebrow">OUR COMMITMENT</div>
+<h2>WHY CHOOSE <span>WINNER?</span></h2>
+<p>Our approach is built around dependable electrical solutions.</p>
 </div>
 
 <div class="why-grid">
-<div class="why">
-<b>✓ Quality Workmanship</b>
-<p>Attention to panel assembly, wiring and finishing.</p>
+<div class="why-card reveal">
+<h3>✓ QUALITY WORK</h3>
+<p>Attention to assembly, wiring and finishing quality.</p>
 </div>
-
-<div class="why">
-<b>✓ Organized Wiring</b>
-<p>Focus on neat and systematic wiring practices.</p>
+<div class="why-card reveal">
+<h3>✓ RELIABLE COMPONENTS</h3>
+<p>Focus on component quality and dependable solutions.</p>
 </div>
-
-<div class="why">
-<b>✓ Reliable Components</b>
-<p>Components selected according to project needs.</p>
+<div class="why-card reveal">
+<h3>✓ SAFETY FOCUS</h3>
+<p>Importance given to organized and safe electrical work.</p>
 </div>
-
-<div class="why">
-<b>✓ Customer Support</b>
-<p>Committed to customer requirements and support.</p>
+<div class="why-card reveal">
+<h3>✓ CUSTOMER SUPPORT</h3>
+<p>Committed to customer satisfaction and service support.</p>
 </div>
 </div>
 </div>
 </section>
 
+<!-- CTA -->
+
+<div class="cta">
+<div class="container reveal">
+<h2>LET'S BUILD SOMETHING <span style="color:#52c5ff">RELIABLE.</span></h2>
+<p>Looking for industrial electrical panel solutions?</p>
+<a href="#contact" class="btn">CONTACT WINNER ELECTRONICS →</a>
+</div>
+</div>
+
 <!-- CONTACT -->
-<section class="section alt" id="contact">
-<div class="container contact-box">
 
-<div>
-<div class="eyebrow">Let's Connect</div>
-<h2>Have a Project <span class="blue">in Mind?</span></h2>
-<p>Contact Winner Electronics for industrial electrical panel and automation requirements.</p>
-<br>
-<a class="btn" href="https://wa.me/919822256267" target="_blank">MESSAGE US ON WHATSAPP ↗</a>
+<section id="contact">
+<div class="container">
+<div class="section-heading reveal">
+<div class="eyebrow">GET IN TOUCH</div>
+<h2>CONTACT <span>US</span></h2>
+<p>Connect with Winner Electronics for your electrical requirements.</p>
 </div>
 
-<div class="details">
-<div class="detail">
-<span>COMPANY</span>
-WINNER ELECTRONICS
-</div>
+<div class="contact-grid">
+<div class="contact-info reveal">
+<h3>WINNER ELECTRONICS</h3>
 
-<div class="detail">
-<span>ADDRESS</span>
+<div class="contact-detail">
+<strong>📍 OUR LOCATION</strong>
 W-178, Ambad, Nashik - 422010, Maharashtra, India
 </div>
 
-<div class="detail">
-<span>PHONE</span>
+<div class="contact-detail">
+<strong>📞 PHONE NUMBER</strong>
 <a href="tel:+919822256267">+91 98222 56267</a>
 </div>
 
-<div class="detail">
-<span>EMAIL</span>
+<div class="contact-detail">
+<strong>✉ EMAIL ADDRESS</strong>
 <a href="mailto:winnerelect@gmail.com">winnerelect@gmail.com</a>
 </div>
 </div>
 
+<div class="contact-card reveal">
+<h3>HAVE A PROJECT IN MIND?</h3>
+<p>Tell us about your industrial electrical panel requirements. Contact our team to discuss your project.</p>
+
+<a class="btn" href="https://wa.me/919822256267?text=Hello%20Winner%20Electronics%2C%20I%20am%20interested%20in%20your%20electrical%20panel%20solutions.">
+CHAT ON WHATSAPP →
+</a>
+</div>
+</div>
 </div>
 </section>
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
-<div class="container footer-row">
-<p>© 2026 <strong>WINNER ELECTRONICS</strong>. All Rights Reserved.</p>
+<div class="container">
+<div class="footer-content">
+<div>
+<div class="logo">WINNER <span>ELECTRONICS</span></div>
 <p>Industrial Electrical Solutions | Ambad, Nashik</p>
+</div>
+
+<div class="footer-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#products">Products</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+
+<div class="copyright">
+© 2026 WINNER ELECTRONICS. All Rights Reserved.
+</div>
 </div>
 </footer>
 
 <a class="whatsapp" href="https://wa.me/919822256267" target="_blank">
-WhatsApp ↗
+WHATSAPP ↗
 </a>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click",()=>{
+  navLinks.classList.toggle("active");
+  menuBtn.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link=>{
+  link.addEventListener("click",()=>{
+    navLinks.classList.remove("active");
+    menuBtn.textContent = "☰";
+  });
+});
+
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+      observer.unobserve(entry.target);
+    }
+  });
+},{threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+</script>
 
 </body>
 </html>
