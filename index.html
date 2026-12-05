@@ -8,13 +8,7 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-
-body{
-font-family:Arial,sans-serif;
-background:#fff;
-color:#000;
-line-height:1.6
-}
+body{font-family:Arial,sans-serif;background:#fff;color:#000;line-height:1.6}
 
 header{
 background:#fff;
@@ -38,20 +32,9 @@ border:3px solid #16a8ff;
 padding:3px
 }
 
-.logo h2{
-font-size:21px;
-color:#000;
-line-height:1.2
-}
-
-.logo .win{color:#16a8ff}
+.logo h2{font-size:21px;color:#16a8ff}
 .logo .ner{color:#000}
-.logo .electronics{
-display:block;
-font-size:13px;
-letter-spacing:3px;
-color:#e57373
-}
+.logo .electronics{color:#e57373}
 
 nav a{
 color:#000;
@@ -59,7 +42,6 @@ text-decoration:none;
 margin:8px;
 font-size:14px
 }
-
 nav a:hover{color:#16a8ff}
 
 .hero{
@@ -68,7 +50,7 @@ padding:100px 8%;
 display:flex;
 align-items:center;
 background:
-linear-gradient(110deg,rgba(255,255,255,.90) 55%,rgba(255,255,255,.72)),
+linear-gradient(110deg,rgba(255,255,255,.90) 55%,rgba(255,255,255,.65)),
 url("./hero-electric-blue.png") center/cover no-repeat
 }
 
@@ -78,11 +60,9 @@ line-height:1.15;
 margin-bottom:20px;
 color:#000
 }
-
 .hero h1 span{color:#19a9ff}
-
 .hero p{
-color:#222;
+color:#333;
 font-size:18px;
 max-width:650px;
 margin-bottom:28px
@@ -98,38 +78,20 @@ text-decoration:none;
 font-weight:bold
 }
 
-section{padding:75px 8%;background:#fff}
-
+section{padding:75px 8%}
 .section-title{
 text-align:center;
 font-size:32px;
 margin-bottom:35px;
 color:#000
 }
-
 .section-title span{color:#16a8ff}
 
 .about{
 text-align:center;
 max-width:850px;
 margin:auto;
-color:#222
-}
-
-.owner{
-margin-top:22px;
-font-size:18px;
-font-weight:bold;
-color:#000
-}
-
-.owner span{color:#078be0}
-
-.team-note{
-margin-top:15px;
-color:#333;
-font-size:16px;
-font-weight:bold
+color:#333
 }
 
 .cards{
@@ -143,46 +105,22 @@ background:#fff;
 border:1px solid #ddd;
 padding:25px;
 border-radius:12px;
-text-align:center;
-box-shadow:0 3px 12px rgba(0,0,0,.06);
-transition:.3s
+text-align:center
 }
-
-.card:hover{
-transform:translateY(-4px);
-border-color:#16a8ff
-}
-
-.card h3{
-color:#078be0;
-margin-bottom:10px
-}
-
-.card p{
-color:#222;
-font-size:14px
-}
+.card h3{color:#078be0;margin-bottom:10px}
+.card p{color:#333;font-size:14px}
 
 .projects{background:#f7f7f7}
-
 .project-note{
 text-align:center;
 color:#333;
 margin-bottom:25px
 }
 
-.contact{
-text-align:center;
-background:#fff
-}
-
-.contact p{
-color:#222;
-margin:10px
-}
+.contact{text-align:center}
+.contact p{color:#333;margin:10px}
 
 /* SOCIAL MEDIA ICONS */
-
 .social-links{
 display:flex;
 justify-content:center;
@@ -206,7 +144,8 @@ transition:.3s
 }
 
 .social-link:hover{
-background:#f2f8ff;
+background:#078be0;
+color:#fff;
 transform:translateY(-4px)
 }
 
@@ -222,12 +161,11 @@ font-weight:bold
 }
 
 footer{
-background:#fff;
+background:#f5f5f5;
 text-align:center;
 padding:22px;
 color:#333;
-font-size:13px;
-border-top:1px solid #ddd
+font-size:13px
 }
 
 .footer-social{
@@ -250,7 +188,7 @@ transition:.3s
 }
 
 .footer-social a:hover{
-background:#f2f8ff;
+background:#078be0;
 transform:translateY(-3px)
 }
 
@@ -272,14 +210,9 @@ nav{text-align:center}
 <body>
 
 <header>
-
 <div class="logo">
 <img src="./logo.png" alt="Winner Electronics Circular Logo">
-
-<h2>
-<span class="win">WIN</span><span class="ner">NER</span>
-<span class="electronics">ELECTRONICS</span>
-</h2>
+<h2><span class="win">WIN</span><span class="ner">NER</span><br><span class="electronics">ELECTRONICS</span></h2>
 </div>
 
 <nav>
@@ -289,85 +222,52 @@ nav{text-align:center}
 <a href="#projects">Projects</a>
 <a href="#contact">Contact</a>
 </nav>
-
 </header>
 
 <div class="hero" id="home">
 <div>
 <h1>Smart Electrical &<br><span>Automation Solutions</span></h1>
-
 <p>Reliable Electrical Control Panels, Industrial Automation and Custom Engineering Solutions.</p>
-
 <a class="btn" href="#contact">Contact Us</a>
 </div>
 </div>
 
 <section id="about">
-
 <h2 class="section-title">About <span>Us</span></h2>
-
 <p class="about">
 WINNER ELECTRONICS provides electrical panel solutions and industrial automation services.
-Our focus is on quality workmanship, reliable performance and customer satisfaction.
-We are supported by an expert working team of skilled professionals committed to delivering high-quality electrical panel manufacturing, precise wiring and dependable automation solutions.
+Under the leadership of our owner, Mr. Sunil Narkhede, our expert working team focuses on quality workmanship, reliable performance and customer satisfaction.
+Our skilled professionals are committed to delivering dependable electrical solutions.
 </p>
-
-<p class="owner">
-Company Owner: <span>Mr. Sunil Narkhede</span>
-</p>
-
-<p class="team-note">
-An Expert Team. Quality Work. Reliable Electrical Solutions.
-</p>
-
 </section>
 
 <section id="services">
-
 <h2 class="section-title">Our <span>Products</span></h2>
 
 <div class="cards">
-
 <div class="card"><h3>PCC Panel</h3><p>Power Control Centre Panels</p></div>
-
 <div class="card"><h3>MCC Panel</h3><p>Motor Control Centre Panels</p></div>
-
 <div class="card"><h3>APFC Panel</h3><p>Automatic Power Factor Correction</p></div>
-
 <div class="card"><h3>PLC Panel</h3><p>Industrial Automation Control</p></div>
-
 <div class="card"><h3>VFD Panel</h3><p>Variable Frequency Drive Solutions</p></div>
-
 <div class="card"><h3>ACB Panel</h3><p>Air Circuit Breaker Panels</p></div>
-
 <div class="card"><h3>AMF Panel</h3><p>Automatic Mains Failure Panels</p></div>
-
 <div class="card"><h3>Other Solutions</h3><p>Custom Electrical Panel Solutions</p></div>
-
 </div>
 </section>
 
 <section class="projects" id="projects">
-
 <h2 class="section-title">Our <span>Projects</span></h2>
-
-<p class="project-note">
-Explore our electrical panel manufacturing and automation work.
-</p>
+<p class="project-note">Explore our electrical panel manufacturing and automation work.</p>
 
 <div class="cards">
-
 <div class="card"><h3>Electrical Panels</h3><p>Panel manufacturing and assembly</p></div>
-
 <div class="card"><h3>Industrial Wiring</h3><p>Professional wiring and installation</p></div>
-
 <div class="card"><h3>Automation Work</h3><p>Control and automation solutions</p></div>
-
 </div>
 </section>
 
 <section class="contact" id="contact">
-
 <h2 class="section-title">Contact <span>Us</span></h2>
 
 <p>For electrical panel and automation enquiries, contact WINNER ELECTRONICS.</p>
@@ -377,7 +277,6 @@ Explore our electrical panel manufacturing and automation work.
 <div class="social-links">
 
 <!-- GOOGLE MAPS LINK -->
-
 <a class="social-link"
 href="https://www.google.com/maps/search/?api=1&query=Winner+Electronics%2C+W-178%2C+MIDC+Ambad%2C+Nashik%2C+Maharashtra+422010%2C+India"
 target="_blank"
@@ -396,7 +295,6 @@ aria-label="Find Winner Electronics on Google Maps">
 </a>
 
 <!-- INSTAGRAM LINK: REPLACE YOUR_USERNAME -->
-
 <a class="social-link"
 href="https://www.instagram.com/YOUR_USERNAME/"
 target="_blank"
